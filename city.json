@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "강남구",
+    "img_src": "https://raw.githubusercontent.com/USER/my-city/main/gangnam_logo.png",
+    "spots": [
+      {
+        "id": 1,
+        "name": "○○ 카페",
+        "description": "디저트가 유명한 2층 카페. 주말 오후엔 줄이 길다.\n\n주소: 서울 강남구 OO로 12\n영업: 10:00 - 22:00",
+        "img_src": "https://raw.githubusercontent.com/USER/my-city/main/local_cafe.png"
+      },
+      {
+        "id": 3,
+        "name": "봉은사",
+        "description": "도심 속에서 조용히 산책하기 좋은 아름다운 사찰입니다.\n\n주소: 서울 강남구 봉은사로 531\n입장료: 무료",
+        "img_src": "https://raw.githubusercontent.com/USER/my-city/main/temple.png"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "용산구",
+    "img_src": "https://raw.githubusercontent.com/USER/my-city/main/yongsan_logo.png",
+    "spots": [
+      {
+        "id": 2,
+        "name": "△△ 식당",
+        "description": "웨이팅이 필수인 유명한 맛집입니다.\n\n주소: 서울 용산구 XX로 34\n영업: 11:30 - 21:00",
+        "img_src": "https://raw.githubusercontent.com/USER/my-city/main/coffee.png"
+      }
+    ]
+  }
+]
